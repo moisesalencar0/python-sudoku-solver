@@ -108,7 +108,7 @@ for quadrant_i in [1, 2, 3]:
             formula.add_clause(clause)
 
 
-# teste 4: Repetição de valor no quadrante
+# # teste 4: Repetição de valor no quadrante
 
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{1}_{2}_{1}_{1}"]])
@@ -118,7 +118,7 @@ for quadrant_i in [1, 2, 3]:
 # print(formula.solve())
 # print(formula.get_model())
 
-# teste 5: Caso aceitável
+# # teste 5: Caso aceitável
 
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{1}_{2}_{1}_{1}"]])
@@ -142,21 +142,21 @@ for quadrant_i in [1, 2, 3]:
                     clause.append(proposition)
             formula.add_clause(clause)
 
-# # #  teste 1:
+# # teste 6:
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{1}_{2}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{1}_{2}_{1}_{2}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{1}_{3}_{1}_{3}"]])
-
+# print("(Teste 6)")
 # print(formula.solve())
 # print(formula.get_model())
 
-# # #  teste 1:
+# # teste 7:
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{1}_{2}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{1}_{2}_{1}_{2}"]])
 # formula.add_clause([mapping_to_int[f"{5}_{1}_{3}_{1}_{3}"]])
-
+# print("(Teste 7)")
 # print(formula.solve())
 # print(formula.get_model())
 
@@ -173,25 +173,25 @@ for quadrant_j in [1, 2, 3]:
                     clause.append(proposition)
             formula.add_clause(clause)
 
-# teste 6: Repetição de valores em uma linha
+# # teste 8: Repetição de valores em uma coluna
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{2}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{2}_{1}_{2}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{3}_{1}_{3}_{1}"]])
-# print("(Teste 6)")
+# print("(Teste 8)")
 # print(formula.solve())
 # print(formula.get_model())
 
-# teste 7:
+# # teste 9:
 # formula.add_clause([mapping_to_int[f"{1}_{1}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{2}_{2}_{1}_{1}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{4}_{2}_{1}_{2}_{1}"]])
 # formula.add_clause([mapping_to_int[f"{5}_{3}_{1}_{3}_{1}"]])
-# print("(Teste 7)")
+# print("(Teste 9)")
 # print(formula.solve())
 # print(formula.get_model())
 
-# teste FINAL:
+# # teste FINAL:
 lines = {
     "line_1": ["5_1_1_1_1", "3_1_2_1_1", "7_1_2_1_2"],
     "line_2": ["6_2_1_1_1", "1_2_1_1_2", "9_2_2_1_2", "5_2_3_1_2"],
@@ -265,5 +265,3 @@ def print_sudoku(squares: list[str]):
   # formula.add_clause(anti_solution)
   # print(formula.solve())
   # print(formula.get_model())
-  
-
