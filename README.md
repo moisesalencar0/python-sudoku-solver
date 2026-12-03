@@ -29,7 +29,7 @@ If the formula is satisfiable, the model returned by the solver is the Sudoku so
 - python-sat
 
 ```bash
-uv install python-sat
+uv add python-sat
 ```
 
 ## 🚀 Usage
@@ -39,7 +39,7 @@ uv install python-sat
 3. Run:
 
 ```bash
-python sudoku.py
+python sudoku.py (or python3 on mac/linux)
 ```
 
 ## 🖥️ Example output
